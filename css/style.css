@@ -1,0 +1,673 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* إعادة تعيين القيم الأساسية */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+
+  }
+
+.nunito {
+  font-family: "Nunito", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+  
+  /* شريط التنقل */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute; /* يضع الشريط فوق الصورة */
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 50px;
+    z-index: 10;
+    padding-right:  10% ;
+    padding-left: 10%; 
+  }
+  
+  .navbar .logo {
+    color: white;
+    font-size: 34px;
+    font-weight: bold;
+  }
+  
+  .navbar .logo span {
+    color: #74b9ff; /* لون مختلف لكلمة tivity */
+  }
+  .navbar .bar{
+    display: none;
+  }
+  .navbar .nav-links {
+    list-style: none;
+    display: flex;
+  }
+  
+  .navbar .nav-links li {
+    margin: 0 10px;
+  }
+  
+  .navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1em;
+    padding: 5px 10px;
+    transition: color 0.3s, background-color 0.3s;
+  }
+  
+  .navbar .nav-links a:hover,
+  .navbar .nav-links .active {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+  }
+  @media (max-width:840px ) {
+    .navbar .logo{
+      font-size:18px ;
+    }
+    .navbar .nav-links {
+      font-size: 14px;
+      display: none;
+    }
+   .navbar  .bar {
+      display: block;
+      color: white; 
+      font-size: 20px;
+      
+    }
+
+
+
+  }
+  
+  /* الصورة الخلفية */
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* ملء الشاشة بالكامل */
+    background: url('../images/pexels-sevenstorm-juhaszimrus-442003.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 1;
+}
+  .hero-content {
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 700px;
+    z-index: 1;
+  }
+  
+  .hero-content h1 {
+    font-size:40px;
+    margin-bottom: 10px;
+  }
+  
+  .hero-content p {
+    font-size: 19px;
+  }
+  @media (max-width:840px ) {
+    .hero-content h1{
+          font-size: 25px;
+    }
+    .hero-content p{
+      font-size: 15px;
+    }
+  }
+  .main-heading {              
+     margin-top: 100px;
+     margin-bottom: 50px;
+    
+  }
+
+
+  .main-heading h3 {
+   font-family: "Nunito" ;
+   font-weight: 400;
+   font-size: 40px;
+   position: relative;
+   display: inline;
+  }
+  
+  @media (max-width:840px) {
+    .main-heading h3{
+      font-size: 25px;
+      font-weight: 300;
+    }
+  }
+
+  @media (min-width:840px) and (max-width:1200px) {
+    .main-heading h3{
+      font-size: 30px;
+    }
+  }
+  .main-heading h3::before{
+    content: '';
+    width: 100%;
+    height: 2px;
+    background-color: black;
+    position: absolute;
+    bottom: -1px;
+   } 
+
+  .main-heading h3::after{
+    content: '';
+    width: 35% ;
+    height: 7px;
+    background-color: orangered;
+    border-radius: 10px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);  
+    bottom: -3px;
+   
+    }
+
+    .about-us{
+      box-shadow: 0 0  10px rgb(132, 132, 132) ;
+      border-radius:20px ;
+      display: flex;
+   
+    } 
+    .about-contact{
+      padding: 50px;
+      width: 65%;
+    }
+    .about-contact .main-heading{
+      margin-top: 10px;
+      margin-bottom: 10px
+    }
+
+    .about-contact .main-heading h3 {
+      font-size: 25px
+    }
+
+
+    .about-contact p .red1{
+      color: orangered
+    }
+
+    .imgabout{
+         width: 35%;
+    }
+    img {
+       height: 100%;
+      width: 100%; 
+        object-fit: cover;
+     
+    }
+    .about-contact ul{
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+    }
+      @media (max-width:840px) {
+        .about-us{
+          display: flex;
+          flex-direction: column-reverse;
+          justify-content: center;
+        }
+        .about-us .imgabout {
+         width: 50%;
+        margin: auto;
+        }
+
+        .about-us .about-contact{
+          width: 100%;
+          padding: 20px;
+        }
+      }
+      @media (min-width:840px)and (max-width:1200px) {
+        .about-us{
+          display: flex;
+          flex-direction: column-reverse;
+          justify-content: center;
+        }
+        .about-us .imgabout {
+         width: 50%;
+        margin: auto;
+        }
+
+        .about-us .about-contact{
+          width: 100%;
+          padding: 30px;
+        }
+      }
+
+
+    .cards{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }  
+    .card {
+     width: 30%;
+     background-color: rgb(255, 255, 255);
+     transition: all ease 0.4s;
+     box-shadow: 0 0 5px black;
+     border-radius: 30px;
+     } 
+     .card:hover {
+      width: 34%;
+      transform: translateY(-40px);
+     }
+     .card:hover h3{
+      color: orange;      
+
+    }
+
+     .card .act-content{
+       padding: 20px;
+       text-align: center;
+     }
+     
+    .card .act-content h3{
+    font-family: "Nunito" ;
+    font-weight: 500;
+    margin-bottom: 20px;    
+    }
+
+    .line{
+      width: 40px;
+      height: 3px;
+      border-radius: 10px;
+      background-color: orange;
+      margin: 50px auto;
+      position: relative;
+    }
+
+     .line::before{
+      content: '';
+      width: 30px;
+      height: 3px;
+      border-radius: 10px;
+      background-color: rgb(74, 74, 73);
+      margin: 50px auto;
+      position: absolute;
+      top: -50px;
+      right:  50px;
+     }  
+   .line::after{ 
+    content: '';
+    width: 30px;
+    height: 3px;
+    border-radius: 10px;
+    background-color: rgb(74, 74, 74);
+    margin: 50px auto;
+    position: absolute;
+    bottom:  -50px;
+    left:  50px;
+   }
+  @media (max-width:1200px) {
+    .cards{
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+    }  
+    .card{
+      width: 65%;
+      margin-bottom: 15px;
+    }
+    .card:hover{
+      width: 70%;
+    }
+  }
+   .Publications{
+
+    display: grid;
+    grid-template-areas: 
+    "img1 img2 "
+    "img3 img4"
+    ; 
+    transition: all ease 0.4s;
+   margin-bottom: 100px;
+   }
+@media (max-width:900px) {
+  .Publications{
+
+    display: grid;
+    grid-template-areas: 
+    "img1  "
+    "img2"
+    "img3"
+    "img4"
+    ; }
+}
+
+   .Publications div:not(.overlay){
+      margin: 10px;
+      position: relative;
+      overflow: hidden;
+     }
+     .Publications  .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% ;
+    height: calc(100% - 5px);
+    background-color: rgba(0, 0, 0, 0.7); 
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 700;  
+
+    
+}
+
+.Publications div:not(.overlay):hover .overlay{ 
+  transform: rotate(1turn);
+  transition: all ease 0.7s;
+ }
+
+ .erports{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+ }
+ .erports .artDate{
+  width: 30%;
+  display: flex;
+  align-items: center;
+
+ }
+ .erports .artDate .date{
+    text-align: center;
+    margin-right: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+ }
+ 
+ .date h3{
+  font-size: 48px;
+  color: #00183C;
+
+
+ }
+ .date p{
+  font-size: 20px;
+ }
+ .date i{
+  margin-top: 10px;
+  background-color: white;
+  box-shadow: 0 0 2px #00183C;
+  border-radius: 5px;
+  padding: 5px 15px; 
+ }
+ .date .arrow{
+  display: flex;
+  justify-content: space-between;
+ }
+ .date .arr{
+  background-color: #00183C;
+  color: white;
+  margin-right: 10px;
+ }
+ .bookImg{
+  width: 67%;
+  height: 100%;
+  
+ }
+ .bookImg img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+ }
+
+ .erports .art-content{
+   width:70%;
+ }
+
+ .erports .art-content h4{
+  font-family: "Nunito";
+  color: #00183C;
+  margin: 15px;
+  text-align: center;
+ }
+ @media(max-width:840px) {
+  .erports{
+   flex-direction: column;
+  }
+  .artDate{
+    width: 100% !important;
+  }
+  .art-content{
+    width: 100% !important;
+  }
+  .bookImg{
+     width: 60%;
+  }
+  .erports .date{
+    width: 30%; 
+
+  }
+ }
+ @media(min-width:840px) and (max-width:1200px) {
+
+  .erports .artDate{
+    width: 40%;
+  }
+
+  .erports .art-content{
+    width: 55%; 
+  }
+ }
+ .contact-us{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 50px;
+ }
+
+ .contact-us .forms{
+   width: 48%;
+
+ }
+ 
+ .forms form {
+  width: 590px ;
+  max-width: 100%;
+
+ }
+ .forms input,textarea{
+  display: block; 
+  width: 100%;
+  height: 50px;
+  outline: none;
+  border: none ;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  padding:20px 20px 20px  60px  ;
+  margin-bottom:10px ;
+ 
+ }
+ .input-container{
+  position: relative;
+  display: flex;
+  align-items: center;
+ }
+
+ .forms i{
+  position: absolute;
+  left: 30px;
+  z-index: 1;
+  transform: translate(-50%,-50%);
+  color: #00183C;
+ }
+ .forms textarea{
+  height: 200px;
+  padding: 20px;
+ }
+ .forms input[type="submit"]{
+  background-color: #00183C;
+  color: #fff;
+ }
+ .map{
+  width: 48%;
+ }
+ .map iframe{
+  width: 590px;
+  max-width: 100%;
+  height: 280px; 
+  box-shadow: 0 0 10px #00183C ;
+  
+ }
+ .map .phones{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+ }
+
+ .map .phones div {
+  margin:10px 0 ;
+display: flex ;
+align-items: center;
+
+ }
+ .map .phones div i{
+  color: #00183C;
+   padding:0  ;
+   padding-right: 10px;
+   }
+   .map .location{
+    display: flex;
+    align-items: center;
+
+   }
+   .location i{
+    color: #00183C;
+    padding: 10px;
+   }
+    .location p{
+      font-size: 14px;
+    }
+    @media (max-width:999px){
+       .contact-us{
+        display: flex;
+        flex-direction: column-reverse ;
+    
+      }
+      .map {
+        margin-bottom: 20px;
+      }
+      .contact-us .map , .contact-us  .forms{
+        width: 100%;
+      }
+      .contact-us .map  .phones p ,.contact-us .map .location p {
+        font-size: 12px;
+      }
+      .contact-us  .map  iframe{
+       width: 100%;
+      } 
+     }
+     @media(min-width:1000px) and (max-width:1200px) {
+
+      .contact-us  .map  iframe{
+        width: 450px;
+       max-width: 100%;
+      } 
+      .contact-us .phones {
+              font-size: 14px;
+      }
+      .contact-us .location{
+        font-size: 14px;
+      }
+     
+     
+   }
+    footer{
+      background-color: #00183C;
+      color: #FFF;
+      font-family: "Nunito";
+      font-weight: 300;
+      padding: 60px;
+  
+    }
+
+    footer .copy{
+      text-align: center;
+
+    }
+    footer .last-one{
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 50px;
+    }
+    .last-one div {
+     width: 20%;
+     display: flex;
+     flex-direction: column;
+     align-items: flex-start;
+    }
+    .last-one div:nth-child(1){
+      width: 25%;
+    }
+    .last-one div ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .last-one div ul li a{
+      text-decoration: none;
+      color: rgb(107, 107, 107);
+    }
+    .last-one div ul li:nth-child(1) a {
+      color: white;
+      font-weight: 400;
+    }
+
+    .last-one .email, .last-one .number ,.last-one .media{
+          flex-direction: row;
+          align-items: center;
+          justify-content: flex-start;
+         margin-bottom: 10px;
+    }
+
+    .last-one .email i, .last-one .number i,.last-one .media i{
+         margin-right:10px ;
+         
+       
+    }
+
+    @media (max-width:840px ) {
+      .last-one{
+        display: flex;
+        flex-direction: column;
+       align-content: center;
+      }
+      .last-one div:not(.email , .number){
+        margin-bottom: 20px;
+        width: 100%;
+
+      }
+    }
